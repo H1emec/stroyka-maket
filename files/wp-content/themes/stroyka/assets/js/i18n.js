@@ -1,7 +1,6 @@
 /* Переключатель языка RUS / ENG / ARM. Русский текст страниц — исходный, переводы подставляются на лету. */
 (() => {
   const DICT = {
-"Демонстрационный макет, не официальный сайт HAY Develop. Комплексы Skyline Towers, Green Park и City Lights и их цены вымышлены.": ["Demo mock-up, not the official HAY Develop website. Skyline Towers, Green Park and City Lights and their prices are fictional.", "Ցուցադրական մակետ է, ոչ HAY Develop-ի պաշտոնական կայքը։ Skyline Towers, Green Park և City Lights համալիրները և դրանց գները հորինված են։"],
 "первый взнос": ["down payment", "կանխավճար"],
 ", без процентов": [", interest-free", ", առանց տոկոսի"],
 "Вид планировки": ["Floor plan view", "Հատակագծի տեսք"],

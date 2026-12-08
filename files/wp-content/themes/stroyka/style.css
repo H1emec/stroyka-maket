@@ -718,7 +718,3 @@ html { -webkit-tap-highlight-color: transparent; }
 img[src*="uploads/hay/cover"] { object-position: 50% 38%; }
 .gallery img[src*="uploads/hay/"] { object-fit: contain; background: var(--white); }
 @media (max-width: 480px) { .top .logo.logo--img, header.top .logo.logo--img { width: 78px; } }
-
-/* Пометка макета: только в опубликованной копии */
-.demo-note { position: fixed; left: 8px; right: 8px; bottom: 8px; z-index: 45; margin-inline: auto; width: fit-content; max-width: calc(100% - 16px); padding: 7px 14px; border-radius: 12px; background: #FFF3C4; color: #3A2E00; font-size: .78rem; line-height: 1.35; text-align: center; box-shadow: 0 2px 12px rgba(0,0,0,.2); }
-@media (max-width: 860px) { .demo-note { bottom: calc(76px + env(safe-area-inset-bottom)); font-size: .68rem; } }
